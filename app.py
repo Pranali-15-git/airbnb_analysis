@@ -455,6 +455,20 @@ def show_chart(fig):
     )
 
 # ---------------------------------------------------------
+# EXTRA ANALYSIS TABS
+# ---------------------------------------------------------
+
+st.divider()
+
+tab1, tab2, tab3, tab4, tab5 = st.tabs([
+    "📍 Location & Price",
+    "🗓️ Availability",
+    "👤 Host Analysis",
+    "⭐ Reviews & Ratings",
+    "🎛️ Explore Parameters"
+])
+
+# ---------------------------------------------------------
 # MAIN DASHBOARD VISUALS
 # ---------------------------------------------------------
 
@@ -612,19 +626,7 @@ if (
     with col6:
         show_chart(fig)
 
-# ---------------------------------------------------------
-# EXTRA ANALYSIS TABS
-# ---------------------------------------------------------
 
-st.divider()
-
-tab1, tab2, tab3, tab4, tab5 = st.tabs([
-    "📍 Location & Price",
-    "🗓️ Availability",
-    "👤 Host Analysis",
-    "⭐ Reviews & Ratings",
-    "🎛️ Explore Parameters"
-])
 
 # ---------------------------------------------------------
 # LOCATION & PRICE
