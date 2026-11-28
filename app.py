@@ -1204,7 +1204,7 @@ st.download_button(
     "⬇️ Download filtered data as CSV",
     data=csv_data,
     file_name="airbnb_filtered_data.csv",
-    mime="text/csv"
+    mime="text/csv",
 
     st.markdown(
     """
