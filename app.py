@@ -1204,28 +1204,9 @@ st.download_button(
     "⬇️ Download filtered data as CSV",
     data=csv_data,
     file_name="airbnb_filtered_data.csv",
-    mime="text/csv",
+    mime="text/csv"
 
-    st.markdown(
-    """
-    <style>
-    div.stDownloadButton > button {
-        color: black !important;
-        background-color: #2563EB !important;
-        border: none;
-        border-radius: 10px;
-        font-weight: bold;
-        padding: 10px 20px;
-    }
-
-    div.stDownloadButton > button:hover {
-        background-color: #1D4ED8 !important;
-        color: white !important;
-    }
-    </style>
-    """,
-    unsafe_allow_html=True
-)
+   
 )
 
 st.caption(
