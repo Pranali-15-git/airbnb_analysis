@@ -115,8 +115,6 @@ st.markdown(
 
 st.title("🏡 Airbnb Listings – Data Analytics Dashboard")
 
-st.success("✅ Dashboard Loaded Successfully!")
-
 st.markdown(
     "Upload your Airbnb CSV file to explore listings, prices, availability, hosts and reviews."
 )
@@ -1209,4 +1207,50 @@ st.download_button(
 
 st.caption(
     "Airbnb Data Analytics Dashboard • Built with Streamlit, Pandas and Plotly"
+)
+
+# ---------------------------------------------------------
+# DASHBOARD COMPLETION
+# ---------------------------------------------------------
+
+with st.expander("📊 Dashboard Summary – Click to View"):
+
+    st.success("Dashboard Successfully Completed!")
+
+    st.write("✔ Data cleaning completed")
+    st.write("✔ Interactive filters added")
+    st.write("✔ KPI cards created")
+    st.write("✔ Location analysis completed")
+    st.write("✔ Price analysis completed")
+    st.write("✔ Availability analysis completed")
+    st.write("✔ Host analysis completed")
+    st.write("✔ Reviews and ratings analysis completed")
+    st.write("✔ Interactive visualizations added")
+    st.write("✔ Filtered data download enabled")
+
+# ---------------------------------------------------------
+# FINAL FOOTER
+# ---------------------------------------------------------
+
+st.markdown("---")
+
+st.markdown(
+    f"""
+    <div style="text-align:center; padding:20px; border-radius:15px;
+                background:{theme['card']};">
+        <h2 style="color:{theme['accent']};">
+            🎉 Dashboard Successfully Completed!
+        </h2>
+        <p style="color:{theme['text']};">
+            Airbnb Data Analytics Dashboard
+        </p>
+        <p style="color:{theme['muted']};">
+            Developed using Python, Streamlit, Pandas and Plotly
+        </p>
+        <p style="color:{theme['accent']};">
+            ✨ Thank you for exploring the dashboard! ✨
+        </p>
+    </div>
+    """,
+    unsafe_allow_html=True
 )
