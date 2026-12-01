@@ -144,7 +144,7 @@ for col in numeric_cols:
             med = data[col].median()
             data[col] = data[col].fillna(med if pd.notna(med) else 0)
 
-    if "last_review" in data.columns:
+if "last_review" in data.columns:
         data["last_review"] = pd.to_datetime(data["last_review"], errors="coerce")
         data["Year"] = data["last_review"].dt.year
         data["Month"] = data["last_review"].dt.month_name()
