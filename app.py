@@ -115,7 +115,7 @@ def load_data(file_bytes):
     }
     data = data.rename(columns=rename_map)
 
-drop_cols = [c for c in ["id", "lat", "long", "country code", "house_rules"] if c in data.columns]
+    drop_cols = [c for c in ["id", "lat", "long", "country code", "house_rules"] if c in data.columns]
     data = data.drop(columns=drop_cols)
 
     text_cols = [
