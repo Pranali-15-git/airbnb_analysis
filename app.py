@@ -150,7 +150,7 @@ if "last_review" in data.columns:
         data["Month"] = data["last_review"].dt.month_name()
         data["Month_Number"] = data["last_review"].dt.month
 
-    return data
+return data
 
 try:
     df = load_data(uploaded_file.getvalue())
