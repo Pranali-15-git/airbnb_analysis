@@ -383,18 +383,8 @@ with tab4:
                         zmin=-1, zmax=1, title="Correlation Heatmap")
         show_chart(fig)
     with tab5:
-    st.write("Choose columns and chart type to create your own visualization.")
-    numeric_cols = filtered.select_dtypes(include=np.number).columns.tolist()
-    categorical_cols = filtered.select_dtypes(include=["object", "category"]).columns.tolist()
-    all_cols = filtered.columns.tolist()
-    a, b, c = st.columns(3)
-    x_col = a.selectbox("X-axis", categorical_cols + numeric_cols)
-    y_options = [col for col in numeric_cols if col != x_col] or all_cols
-    y_col = b.selectbox("Y-axis", y_options)
-    chart_type = c.selectbox("Chart type", ["Bar", "Line", "Scatter", "Histogram", "Box", "Violin", "Area", "Pie"])
+        st.write("Choose columns and chart type to create your own visualization.")
 
-    chart_df = filtered[[x_col, y_col]].dropna()
-    if len(chart_df) > 15000: chart_df = chart_df.sample(15000, random_state=42)
 
     try:
         if chart_type == "Bar":
