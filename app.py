@@ -382,7 +382,7 @@ with tab4:
         fig = px.imshow(corr, text_auto=".2f", aspect="auto", color_continuous_scale="RdBu_r",
                         zmin=-1, zmax=1, title="Correlation Heatmap")
         show_chart(fig)
-        with tab5:
+    with tab5:
     st.write("Choose columns and chart type to create your own visualization.")
     numeric_cols = filtered.select_dtypes(include=np.number).columns.tolist()
     categorical_cols = filtered.select_dtypes(include=["object", "category"]).columns.tolist()
